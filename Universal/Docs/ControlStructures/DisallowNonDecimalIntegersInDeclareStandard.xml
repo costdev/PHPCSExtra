@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<documentation xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="https://phpcsstandards.github.io/PHPCSDevTools/phpcsdocs.xsd"
+    title="Disallow Non-Decimal Integers In Declare"
+    >
+    <standard>
+    <![CDATA[
+    The use of non-decimal integers in declare statements is not allowed.
+    ]]>
+    </standard>
+    <code_comparison>
+        <code title="Valid: Using a decimal integer in a declare statement.">
+        <![CDATA[
+declare(strict_types=<em>1</em>, ticks=<em>5</em>);
+        ]]>
+        </code>
+        <code title="Invalid: Using non-decimal integers in a declare statement.">
+        <![CDATA[
+declare(strict_types=<em>0x1</em>, ticks=<em>0o5</em>)
+        ]]>
+        </code>
+    </code_comparison>
+</documentation>
