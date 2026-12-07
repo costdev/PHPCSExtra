@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<documentation xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="https://phpcsstandards.github.io/PHPCSDevTools/phpcsdocs.xsd"
+    title="Explicit Octals"
+    >
+    <standard>
+    <![CDATA[
+    Octal integers must use explicit octal syntax.
+    ]]>
+    </standard>
+    <code_comparison>
+        <code title="Valid: Using explicit octal syntax.">
+        <![CDATA[
+$i = <em>0o0</em>;
+        ]]>
+        </code>
+        <code title="Invalid: Using implicit octal syntax.">
+        <![CDATA[
+$i = <em>00</em>;
+        ]]>
+        </code>
+    </code_comparison>
+</documentation>
